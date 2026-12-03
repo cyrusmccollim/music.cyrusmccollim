@@ -18,6 +18,9 @@ const rawAudioData = {
         ]
     },
     "original": {
+        "Electronic": [
+            "original/electronic/Warpzone.mp3"
+        ],
         "Ensemble": [
             "original/ensemble/Cowboy Crossing (Country).mp3",
             "original/ensemble/Easy Drifter (Country).mp3",
